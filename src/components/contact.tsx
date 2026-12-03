@@ -63,7 +63,7 @@ export default function Contact() {
 
       <div className="mt-4 grid items-start gap-8 md:grid-cols-2">
         {/* Kiri: ajakan */}
-        <div>
+        <div data-aos="zoom-in-right">
           <p className="font-mono text-sm text-accent">$ ping donna</p>
           <h3 className="mt-2 text-3xl font-semibold leading-tight text-ink sm:text-4xl">
             Let's Work <span className="text-primary">Together</span>
@@ -105,7 +105,7 @@ export default function Contact() {
         </div>
 
         {/* Kanan: form terminal */}
-        <form
+        <form data-aos="zoom-in-left"
           onSubmit={handleSubmit}
           className="overflow-hidden rounded-2xl border-2 border-surface bg-surface/40"
         >

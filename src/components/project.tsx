@@ -1,9 +1,11 @@
 function Project(){
     return(
         <section id="projects" className="max-w-6xl mx-auto px-4 sm:px-8 py-16">
-             <h2 className="font-mono text-ink/60 text-sm">04 / project</h2>
+             <h2 data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine" className="font-mono text-ink/60 text-sm">04 / project</h2>
              <div id="proj-grid" className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
-                <article className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
+                <article data-aos="zoom-in" className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
                     <img src="img/Project/silala.jpeg"
                     alt="Tampilan halaman utama Mano E-commerce Store"
                     loading="lazy"
@@ -35,7 +37,7 @@ function Project(){
 
                 </article>
                 
-                <article className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
+                <article data-aos="zoom-in" className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
                     <img src="img/Project/kreavisa.jpeg"
                     alt="Tampilan halaman utama Mano E-commerce Store"
                     loading="lazy"
@@ -68,7 +70,7 @@ function Project(){
                 </article>
 
 
-                <article className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
+                <article data-aos="zoom-in" className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
                     <img src="img/Project/qode.jpeg"
                     alt="Tampilan halaman utama Mano E-commerce Store"
                     loading="lazy"
@@ -101,7 +103,7 @@ function Project(){
                 </article>
 
 
-                <article className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
+                <article data-aos="zoom-in" className="group relative overflow-hidden rounded-3xl border-2 border-surface aspect-[16/10] transition duration-300 hover:border-primary/60 hover:shadow-glow">
                     <img src="img/Project/smartis_project.png"
                     alt="Tampilan halaman utama Mano E-commerce Store"
                     loading="lazy"

@@ -144,7 +144,7 @@ export default function Hero({}: HeroProps) {
     <section id="home" className="max-w-6xl mx-auto px-4 sm:px-8 py-16">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
         
-        <div className="flex flex-col justify-center">
+        <div data-aos="fade-right" className="flex flex-col justify-center">
           <p className="font-mono text-sm text-accent mb-3">
             &gt; hello, world<span className="animate-blink">_</span>
           </p>
@@ -190,7 +190,7 @@ export default function Hero({}: HeroProps) {
           </div>
         </div>
 
-        <div className="flex flex-col justify-center">
+        <div data-aos="fade-left" className="flex flex-col justify-center">
           <Terminal />
         </div>
 

@@ -1,145 +1,144 @@
 import { useState } from 'react'
 
-const LEVEL = ['', 'Beginner', 'Basic', 'Comfortable', 'Advanced ', 'Expert']
+const LEVEL = ['', 'Beginner', 'Basic', 'Comfortable', 'Advanced', 'Expert']
 
 const SKILLS = {
   Backend: [
- { 
-  name: 'Laravel', 
-  level: 5, 
-  note: 'Stack utamaku untuk backend dan API.',
-  icon: (
-    <img 
-      src="/img/skill/laravel-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-  )
-},
-    { 
-      name: 'PHP', 
-      level: 5, 
+    {
+      name: 'Laravel',
+      level: 5,
+      note: 'Stack utamaku untuk backend dan API.',
+      icon: (
+        <img
+          src="/img/skill/laravel-2d.png"
+          alt="Laravel Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
+    },
+    {
+      name: 'PHP',
+      level: 5,
       note: 'Bahasa dasar di balik Laravel.',
       icon: (
-        <img 
-      src="/img/skill/php-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/php-2d.png"
+          alt="PHP Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-    { 
-      name: 'SQL', 
-      level: 5, 
+    {
+      name: 'SQL',
+      level: 5,
       note: 'Dipakai tiap hari saat jadi IT Web Support.',
       icon: (
-       <img 
-      src="/img/skill/mysql-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/mysql-2d.png"
+          alt="MySQL Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-   
   ],
   Frontend: [
-    { 
-      name: 'Tailwind', 
-      level: 5, 
+    {
+      name: 'Tailwind',
+      level: 5,
       note: 'Dipakai untuk portofolio ini.',
       icon: (
-      <img 
-      src="/img/skill/tailwind-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/tailwind-2d.png"
+          alt="Tailwind Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-    { 
-      name: 'JavaScript', 
-      level: 4, 
+    {
+      name: 'JavaScript',
+      level: 4,
       note: 'Untuk interaksi di browser.',
       icon: (
-       <img 
-      src="/img/skill/js-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/js-2d.png"
+          alt="JavaScript Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-    { 
-      name: 'React', 
-      level: 4, 
+    {
+      name: 'React',
+      level: 4,
       note: 'Sedang kupelajari lewat portofolio ini.',
       icon: (
-       <img 
-      src="/img/skill/react-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/react-2d.png"
+          alt="React Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-    { 
-      name: 'HTML/CSS', 
-      level: 5, 
+    {
+      name: 'HTML/CSS',
+      level: 5,
       note: 'Fondasi semua tampilan web.',
       icon: (
-        <img 
-      src="/img/skill/htmlcss-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/htmlcss-2d.png"
+          alt="HTML/CSS Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
   ],
   Tools: [
-    { 
-      name: 'Figma', 
-      level: 5, 
+    {
+      name: 'Figma',
+      level: 5,
       note: 'Merancang tampilan sebelum dikoding.',
       icon: (
-             <img 
-      src="/img/skill/figma-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/figma-2d.png"
+          alt="Figma Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-    { 
-      name: 'Git', 
-      level: 5, 
+    {
+      name: 'Git',
+      level: 5,
       note: 'Pernah mencoba untuk aplikasi mobile.',
       icon: (
-              <img 
-      src="/img/skill/git-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/git-2d.png"
+          alt="Git Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-    { 
-      name: 'Github', 
-      level: 5, 
+    {
+      name: 'Github',
+      level: 5,
       note: 'Pernah mencoba untuk aplikasi mobile.',
       icon: (
-              <img 
-      src="/img/skill/github-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/github-2d.png"
+          alt="GitHub Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
-     { 
-      name: 'Postman', 
-      level: 5, 
+    {
+      name: 'Postman',
+      level: 5,
       note: 'Merancang endpoint yang rapi.',
       icon: (
-        <img 
-      src="/img/skill/postman-2d.png" 
-      alt="Laravel Logo" 
-      className="w-full h-full object-cover"
-    />
-      )
+        <img
+          src="/img/skill/postman-2d.png"
+          alt="Postman Logo"
+          className="h-full w-full object-cover"
+        />
+      ),
     },
   ],
 }
@@ -160,8 +159,8 @@ function Pips({ level }) {
 
 export default function Skills() {
   const tabs = Object.keys(SKILLS)
-  const [tab, setTab] = useState(tabs[0])      // kategori yang dipilih
-  const [index, setIndex] = useState(0)        // item yang dipilih
+  const [tab, setTab] = useState(tabs[0]) // kategori yang dipilih
+  const [index, setIndex] = useState(0) // item yang dipilih
 
   const items = SKILLS[tab]
   const selected = items[index]
@@ -172,10 +171,12 @@ export default function Skills() {
   }
 
   return (
-    <section id="skill" className="max-w-6xl mx-auto px-4 sm:px-8 py-16">
-      <h2 className="font-mono text-ink/60 text-sm">06 / skill</h2>
+    <section id="skill" className="mx-auto max-w-6xl px-4 py-16 sm:px-8">
+      <h2 data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine" className="font-mono text-sm text-ink/60">06 / skill</h2>
 
-      <div className="mt-4 overflow-hidden rounded-2xl border-2 border-surface bg-surface/40">
+      <div data-aos="zoom-in-down" className="mt-4 overflow-hidden rounded-2xl border-2 border-surface bg-surface/40">
         {/* Bar jendela */}
         <div className="flex items-center gap-2 border-b border-ink/10 bg-surface px-4 py-2.5">
           <span className="h-2.5 w-2.5 rounded-full bg-primary" />
@@ -207,35 +208,34 @@ export default function Skills() {
 
         <div className="grid gap-4 p-4 sm:p-5 md:grid-cols-[1.3fr_1fr]">
           {/* Kotak item dengan Icon */}
-          <div className="grid grid-cols-3 content-start gap-2 sm:grid-cols-4">
+          <div className="grid min-w-0 grid-cols-3 content-start gap-2 sm:grid-cols-4">
             {items.map((item, i) => (
               <button
                 key={item.name}
                 type="button"
                 onClick={() => setIndex(i)}
                 aria-pressed={i === index}
-                className={`flex aspect-square flex-col items-center justify-center gap-1.5 rounded-xl border transition hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
+                className={`flex aspect-square min-w-0 flex-col items-center justify-center gap-1.5 overflow-hidden rounded-xl border p-1.5 transition hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary ${
                   i === index
                     ? 'border-primary bg-primary/10 shadow-sm'
                     : 'border-ink/20 bg-canvas hover:border-primary/60'
                 }`}
               >
-                {/* Menampilkan SVG Logo Tech */}
-               <div className="flex h-28 w-28 items-center justify-center overflow-hidden rounded-lg">
-                    {item.icon}
-              </div>
-                {/* <span className="px-1 text-center text-[11px] font-medium leading-tight text-ink/80 truncate w-full">
-                  {item.name}
-                </span> */}
+                <div className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-lg sm:h-20 sm:w-20 md:h-24 md:w-24">
+                  {item.icon}
+                </div>
               </button>
             ))}
           </div>
 
           {/* Panel inspector */}
-          <div className="rounded-xl border border-dashed border-ink/25 p-4 flex flex-col justify-center" aria-live="polite">
+          <div
+            className="flex flex-col justify-center rounded-xl border border-dashed border-ink/25 p-4"
+            aria-live="polite"
+          >
             <p className="font-mono text-[11px] text-accent">inspect --item</p>
-            <div className="flex items-center gap-3 mt-1">
-              <div className="flex h-8 w-8 items-center justify-center">
+            <div className="mt-1 flex items-center gap-3">
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center overflow-hidden rounded">
                 {selected.icon}
               </div>
               <p className="text-lg font-semibold text-ink">{selected.name}</p>

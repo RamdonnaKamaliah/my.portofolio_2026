@@ -59,12 +59,14 @@ function About() {
   return (
     <section id="about" className="max-w-6xl mx-auto px-4 sm:px-8 py-16">
       <div>
-        <h2 className="font-mono text-ink/60 text-sm">02 / About</h2>
+        <h2 data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine" className="font-mono text-ink/60 text-sm">02 / About</h2>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center mt-4">
-        {/* Kolom Kiri: Foto / Card */}
-        <div className="relative max-w-md mx-auto md:mx-0 w-full aspect-square">
+       
+        <div data-aos="flip-right" className="relative max-w-md mx-auto md:mx-0 w-full aspect-square">
           <div className="absolute inset-0 border-2 border-primary rounded-2xl translate-x-4 translate-y-4 z-0"></div>
 
           <div className="relative z-10 bg-white rounded-2xl border-2 border-surface overflow-hidden h-full w-full shadow-lg">
@@ -85,8 +87,8 @@ function About() {
           </div>
         </div>
 
-        {/* Kolom Kanan: Teks & Informasi */}
-        <div className="flex flex-col gap-4">
+      
+        <div data-aos="fade-left" className="flex flex-col gap-4">
           <h2 className="font-mono text-sm text-accent">$ about.md</h2>
 
           <h1 className="font-semibold text-xl text-ink">

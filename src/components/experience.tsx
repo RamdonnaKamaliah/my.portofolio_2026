@@ -9,12 +9,14 @@ function Experience() {
     return(
         <section id="experience" className="max-w-6xl mx-auto px-4 sm:px-8 py-16">
             <div>
-                <h2 className="font-mono text-ink/60 text-sm">05 / Experience</h2>
+                <h2 data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine" className="font-mono text-ink/60 text-sm">05 / Experience</h2>
             </div>
 
         {/* BENTANG */}
 
-            <div className="mt-4 rounded-2xl border-2 border-surface bg-surface/40 p-5 sm:p-6">
+            <div data-aos="fade-up-left" className="mt-4 rounded-2xl border-2 border-surface bg-surface/40 p-5 sm:p-6">
   {/* Header Perusahaan + Tombol Panah di Pinggir Kanan */}
   <div className="flex items-start sm:items-center justify-between gap-4">
     <div className="flex items-center gap-4">
@@ -157,7 +159,7 @@ function Experience() {
 
 {/* BPMSPH */}
 
-          <div className="mt-4 rounded-2xl border-2 border-surface bg-surface/40 p-5 sm:p-6">
+          <div data-aos="fade-up-right" className="mt-4 rounded-2xl border-2 border-surface bg-surface/40 p-5 sm:p-6">
   {/* Header Perusahaan + Tombol Panah di Pinggir Kanan */}
   <div className="flex items-start sm:items-center justify-between gap-4">
     <div className="flex items-center gap-4">

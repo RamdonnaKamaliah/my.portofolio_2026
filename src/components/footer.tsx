@@ -1,6 +1,6 @@
 function Footer(){
     return(
-        <section className=" max-w-6xl mx-auto px-4 sm:px-8 py-16">
+        <section data-aos="fade-up" className=" max-w-6xl mx-auto px-4 sm:px-8 py-16">
 
         <div className="w-full">
             <p className="text-center font-mono text-sm">-- end of file --</p>

@@ -22,12 +22,14 @@ export default function Media() {
   return (
     <section id="media" className="max-w-6xl mx-auto px-4 sm:px-8 py-16">
       <div>
-        <h2 className="font-mono text-ink/60 text-sm">03 / medsos</h2>
+        <h2 data-aos="fade-right"
+     data-aos-offset="300"
+     data-aos-easing="ease-in-sine" className="font-mono text-ink/60 text-sm">03 / medsos</h2>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {/* Kotak GitHub Activity */}
-        <div className="border-2 border-surface py-4 px-4 rounded-2xl mt-4 bg-surface/20">
+        <div data-aos="zoom-in-up" className="border-2 border-surface py-4 px-4 rounded-2xl mt-4 bg-surface/20">
           <h3 className="font-mono text-sm text-ink mb-3">Github Activity</h3>
           <div id="gh-graph" className="overflow-x-auto pb-1">
             {ghStats.loading ? (
@@ -46,7 +48,7 @@ export default function Media() {
         </div>
 
         {/* Kotak Spotify */}
-        <div className="border-2 border-surface py-4 px-4 rounded-2xl mt-4 bg-surface/20">
+        <div data-aos="zoom-in-up" className="border-2 border-surface py-4 px-4 rounded-2xl mt-4 bg-surface/20">
           <h3 className="font-mono text-sm text-ink mb-3">My Favorite song</h3>
           <iframe
             src="https://open.spotify.com/embed/track/0NGFAcYQVHCIdQea2qSs1I?utm_source=generator&si=474864e9125e4531"
@@ -60,9 +62,9 @@ export default function Media() {
       </div>
 
       {/* Grid Sosmed Cards */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
+      <div  className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
         {/* GitHub Card */}
-        <a
+        <a data-aos="zoom-in-up"
           href="https://github.com/RamdonnaKamaliah"
           target="_blank"
           rel="noopener noreferrer"
@@ -86,7 +88,7 @@ export default function Media() {
         </a>
 
         {/* LinkedIn Card */}
-        <a
+        <a data-aos="zoom-in-up"
           href="https://www.linkedin.com/in/ramdona-kamaliah-111b46334/"
           target="_blank"
           rel="noopener noreferrer"
@@ -111,7 +113,7 @@ export default function Media() {
         </a>
 
         {/* Instagram Card */}
-        <a
+        <a data-aos="zoom-in-up"
           href="https://www.instagram.com/kamalie.dev"
           target="_blank"
           rel="noopener noreferrer"
